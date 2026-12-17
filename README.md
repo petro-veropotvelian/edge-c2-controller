@@ -82,3 +82,10 @@ Expected JSON from auto_stub:
    - When forwarding a waypoint: `[C2] fwd: north=X east=Y`
 
    - When blocking a waypoint: `[C2] blocked: waypoint in STATE`
+
+
+## Note on commit history
+
+This repository was migrated from a private repository. The commit dates
+approximate the period of the actual work on the project (June-September 2026,
+as part of the "C++ for Military Tech" course) and are not exact timestamps.
